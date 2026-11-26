@@ -1,47 +1,25 @@
-# module-algorithm-interview
+# 数据结构与算法刷题 · OpenSkill Galaxy
 
 OpenSkill Galaxy · **数据结构与算法刷题** 模块
-
 面向校招、实习、转码、编程考试、算法入门和技术面试的学习者，提供从数据结构基础到经典算法套路的静态课程、刷题、解析、模拟面试和案例训练模块。
+本模块题库用于模拟练习。
 
-**声明**：所有题目均为原创模拟练习（source_type = `curated-generated`）。
+[开始学习](https://openskill-galaxy.github.io/module-algorithm-interview/) · [学习路线](https://openskill-galaxy.github.io/module-algorithm-interview/?page=%2Froutes) · [题库练习](https://openskill-galaxy.github.io/module-algorithm-interview/?page=%2Fquestions) · [案例训练](https://openskill-galaxy.github.io/module-algorithm-interview/?page=%2Fcases) · [返回主站](https://openskill-galaxy.github.io/)
 
-## 访问地址
-
-- 线上：https://openskill-galaxy.github.io/module-algorithm-interview/
-- 仓库：https://github.com/openskill-galaxy/module-algorithm-interview
-- 总入口站：https://openskill-galaxy.github.io/
-
-## 技术栈
-
-Vite + React + TypeScript + Tailwind CSS + React Router + Zustand + Fuse.js + 静态 JSON + GitHub Actions Pages。无后端、无数据库。
-
-## 数据规模
-
-| 数据集 | 数量 |
-|---|---|
-| courses | 14 |
-| lessons | 185 |
-| knowledge-points | 820 |
-| questions | 3500（8 题型：single=900, multiple=400, judge=350, fill=300, short=450, calculation=250, case_analysis=350, code=500） |
-| cases | 240 |
-| exams | 105 |
-| routes | 30 |
-| glossary | 360 |
-| faqs | 200 |
-| tags | 1150 |
-| search-index | 5319 |
+本模块当前公开 **4 门课、8 节讲义、26 道练习题、3 套试卷和 3 个案例**。打开课程页可进入本章练习。题库记录最近作答结果，并在到期时给出复习入口。案例可保留草稿、导出作品和收回他人评语。
 
 ## 本地开发
 
+使用 Node.js 22。课程、讲义和题库位于 [public/data](public/data/)，编辑后先校验再构建。
+
 ```bash
-npm install
-npm run dev      # 开发服务器
-npm run build    # 生产构建
-npm run preview  # 预览构建
-node scripts/validate-data.mjs  # 静态数据校验
+npm ci
+npm run dev
+node scripts/validate-data.mjs
+npm run build
+npm run preview
 ```
 
-## License
+`main` 分支更新后由 GitHub Actions 发布到 GitHub Pages。[模块维护说明](https://github.com/openskill-galaxy/openskill-galaxy-tools/blob/main/MODULE_WORKFLOW.md) · [发布核验](https://github.com/openskill-galaxy/openskill-galaxy-tools/blob/main/GITHUB_PAGES_DEPLOY_GUIDE.md)
 
-MIT
+[MIT 许可](https://opensource.org/license/mit)

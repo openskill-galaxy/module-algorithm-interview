@@ -1,71 +1,78 @@
 [
   {
     "id": "mod-algorithm-interview-c-1",
-    "title": "数据结构与算法刷题 架构原理与初始化",
+    "title": "双指针、滑动窗口与前缀和模板",
     "slug": "course-1",
-    "summary": "深度探索 数据结构与算法刷题 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "掌握相向/快慢双指针、可变长滑动窗口框架与前缀和+哈希表子数组统计，将 O(n^2) 优雅降为 O(n)。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 54,
+    "estimatedHours": 10,
     "lessons": [
       "mod-algorithm-interview-l-1",
       "mod-algorithm-interview-l-2"
     ],
     "tags": [
-      "数据结构",
-      "算法",
-      "刷题",
-      "校招",
-      "面试",
-      "Python",
-      "动态规划",
-      "图搜索"
+      "双指针",
+      "滑动窗口",
+      "前缀和",
+      "哈希表"
     ]
   },
   {
     "id": "mod-algorithm-interview-c-2",
-    "title": "数据结构与算法刷题 核心机制与开发实战",
+    "title": "链表技巧、LRU 缓存与单调栈",
     "slug": "course-2",
-    "summary": "掌握 数据结构与算法刷题 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "吃透哨兵节点链表操作、哈希+双向链表 O(1) LRU 缓存设计，以及单调栈秒杀“下一个更大元素”与接雨水。",
     "order": 2,
-    "difficulty": "easy",
-    "estimatedHours": 54,
+    "difficulty": "medium",
+    "estimatedHours": 12,
     "lessons": [
       "mod-algorithm-interview-l-3",
       "mod-algorithm-interview-l-4"
     ],
     "tags": [
-      "数据结构",
-      "算法",
-      "刷题",
-      "校招",
-      "面试",
-      "Python",
-      "动态规划",
-      "图搜索"
+      "链表",
+      "LRU缓存",
+      "单调栈",
+      "优先队列"
     ]
   },
   {
     "id": "mod-algorithm-interview-c-3",
-    "title": "数据结构与算法刷题 高级优化与生产部署",
+    "title": "二叉树、回溯剪枝与图搜索",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "建立二叉树递归分解/遍历双思维，掌握排列组合子集回溯去重模板，以及拓扑排序与 Dijkstra 最短路。",
     "order": 3,
-    "difficulty": "easy",
-    "estimatedHours": 54,
+    "difficulty": "medium",
+    "estimatedHours": 14,
     "lessons": [
       "mod-algorithm-interview-l-5",
       "mod-algorithm-interview-l-6"
     ],
     "tags": [
-      "数据结构",
-      "算法",
-      "刷题",
-      "校招",
-      "面试",
-      "Python",
+      "二叉树",
+      "回溯算法",
+      "拓扑排序",
+      "Dijkstra"
+    ]
+  },
+  {
+    "id": "mod-algorithm-interview-c-4",
+    "title": "二分答案与动态规划系统通关",
+    "slug": "course-4",
+    "summary": "统一红蓝染色二分边界模板，掌握线性 DP、0-1/完全背包与状态机 DP 的状态定义与空间压缩套路。",
+    "order": 4,
+    "difficulty": "hard",
+    "estimatedHours": 14,
+    "lessons": [
+      "mod-algorithm-interview-l-7",
+      "mod-algorithm-interview-l-8"
+    ],
+    "tags": [
+      "二分答案",
       "动态规划",
-      "图搜索"
+      "背包问题",
+      "状态机DP"
     ]
   }
 ]

@@ -2,79 +2,100 @@
   {
     "id": "mod-algorithm-interview-route-1",
     "slug": "professional-path",
-    "title": "数据结构与算法刷题 专业级成长路线",
-    "summary": "带您由浅入深、由原理到实战系统通关 数据结构与算法刷题 核心要点。",
+    "title": "算法面试高频题型系统通关路线",
+    "summary": "从双指针/滑窗/前缀和、链表 LRU/单调栈，到二叉树/回溯/图搜索、二分答案与动态规划的完整刷题套路。",
     "steps": [
       {
         "order": 1,
-        "title": "数据结构与算法刷题 环境依赖搭建与运行机制",
-        "description": "学习课时: 了解平台运行依赖、环境参数配置以及本地运行引导流程。",
+        "title": "相向双指针、快慢双指针与原地去重",
+        "description": "建立利用单调性降维的核心直觉与三数之和去重模板。",
         "courseId": "mod-algorithm-interview-c-1",
         "lessonId": "mod-algorithm-interview-l-1"
       },
       {
         "order": 2,
-        "title": "数据结构与算法刷题 配置文件覆盖与属性解析",
-        "description": "学习课时: 学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
+        "title": "可变长滑动窗口与前缀和 + 哈希表",
+        "description": "理清正数滑窗与含负数前缀和哈希的选型分界。",
         "courseId": "mod-algorithm-interview-c-1",
         "lessonId": "mod-algorithm-interview-l-2"
       },
       {
         "order": 3,
-        "title": "数据结构与算法刷题 API 接口规范与数据通信",
-        "description": "学习课时: 掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
+        "title": "链表反转、环检测与 O(1) LRU 缓存设计",
+        "description": "攻克哨兵节点、Floyd 判圈与手撕 LRU 缓存。",
         "courseId": "mod-algorithm-interview-c-2",
         "lessonId": "mod-algorithm-interview-l-3"
       },
       {
         "order": 4,
-        "title": "数据结构与算法刷题 核心控制器与数据校验机制",
-        "description": "学习课时: 掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
+        "title": "单调栈与 Top-K 优先队列模板",
+        "description": "掌握右侧更大元素单调栈与海量数据小顶堆 Top-K。",
         "courseId": "mod-algorithm-interview-c-2",
         "lessonId": "mod-algorithm-interview-l-4"
       },
       {
         "order": 5,
-        "title": "数据结构与算法刷题 缓存优化与垃圾回收调优",
-        "description": "学习课时: 定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
+        "title": "二叉树递归双思维与最近公共祖先（LCA）",
+        "description": "建立前序传参与后序分解两大树递归范式。",
         "courseId": "mod-algorithm-interview-c-3",
         "lessonId": "mod-algorithm-interview-l-5"
       },
       {
         "order": 6,
-        "title": "数据结构与算法刷题 可观测性日志与分布式链路监控",
-        "description": "学习课时: 配置全局日志收集管道，分析高负载服务下的运行指标波动。",
+        "title": "回溯剪枝框架与图搜索（拓扑排序 / Dijkstra）",
+        "description": "统一排列组合去重模板与图论两大必考算法。",
         "courseId": "mod-algorithm-interview-c-3",
         "lessonId": "mod-algorithm-interview-l-6"
+      },
+      {
+        "order": 7,
+        "title": "二分查找万能边界模板与“二分答案”思维",
+        "description": "一套永不死循环模板拿下边界查找与极值判定题。",
+        "courseId": "mod-algorithm-interview-c-4",
+        "lessonId": "mod-algorithm-interview-l-7"
+      },
+      {
+        "order": 8,
+        "title": "动态规划状态设计：背包、子序列与状态机 DP",
+        "description": "吃透 0-1/完全背包遍历方向与股票状态机模型。",
+        "courseId": "mod-algorithm-interview-c-4",
+        "lessonId": "mod-algorithm-interview-l-8"
       }
     ]
   },
   {
     "id": "mod-algorithm-interview-route-2",
     "slug": "quick-start-path",
-    "title": "数据结构与算法刷题 快速通关极速路线",
-    "summary": "专为快速开发或面试突击设计的速成学习路径。",
+    "title": "面试前 7 天手撕代码 4 课冲刺路线",
+    "summary": "聚焦出现频率最高的 4 类手撕题模板：滑窗、LRU 链表、二叉树递归与背包/状态机 DP。",
     "steps": [
       {
         "order": 1,
-        "title": "数据结构与算法刷题 环境依赖搭建与运行机制",
-        "description": "学习课时: 了解平台运行依赖、环境参数配置以及本地运行引导流程。",
+        "title": "可变长滑动窗口与前缀和 + 哈希表",
+        "description": "数组与子串题最高频 O(n) 模板。",
         "courseId": "mod-algorithm-interview-c-1",
-        "lessonId": "mod-algorithm-interview-l-1"
+        "lessonId": "mod-algorithm-interview-l-2"
       },
       {
-        "order": 3,
-        "title": "数据结构与算法刷题 API 接口规范与数据通信",
-        "description": "学习课时: 掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
+        "order": 2,
+        "title": "链表反转、环检测与 O(1) LRU 缓存设计",
+        "description": "一面手撕代码榜首常客。",
         "courseId": "mod-algorithm-interview-c-2",
         "lessonId": "mod-algorithm-interview-l-3"
       },
       {
-        "order": 5,
-        "title": "数据结构与算法刷题 缓存优化与垃圾回收调优",
-        "description": "学习课时: 定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
+        "order": 3,
+        "title": "二叉树递归双思维与最近公共祖先（LCA）",
+        "description": "高频树形结构递归必会题。",
         "courseId": "mod-algorithm-interview-c-3",
         "lessonId": "mod-algorithm-interview-l-5"
+      },
+      {
+        "order": 4,
+        "title": "动态规划状态设计：背包、子序列与状态机 DP",
+        "description": "区分候选人上限的关键压轴题型。",
+        "courseId": "mod-algorithm-interview-c-4",
+        "lessonId": "mod-algorithm-interview-l-8"
       }
     ]
   }

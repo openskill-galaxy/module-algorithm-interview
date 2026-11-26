@@ -3,66 +3,128 @@
     "id": "mod-algorithm-interview-l-1",
     "courseId": "mod-algorithm-interview-c-1",
     "order": 1,
-    "title": "数据结构与算法刷题 环境依赖搭建与运行机制",
+    "title": "相向双指针、快慢双指针与原地去重",
     "slug": "lesson-1-1",
-    "summary": "了解平台运行依赖、环境参数配置以及本地运行引导流程。",
-    "contentMarkdown": "# 数据结构与算法刷题 环境依赖搭建与运行机制\n          \n## 1. 概述与背景\n在进行 `数据结构与算法刷题` 的开发实践中，`数据结构与算法刷题 环境依赖搭建与运行机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 数据结构与算法刷题 生产实践示例\nconsole.log(\"Initializing 数据结构与算法刷题 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "用单调性消去无效枚举，掌握有序数组三数之和去重与快慢指针原地修改的统一套路。",
+    "contentMarkdown": "# 相向双指针、快慢双指针与原地去重\n\n## 1. 什么时候能用双指针？\n当暴力双层循环存在**单调性**（如数组有序、或窗口越宽和越大），移动一侧指针就能成批排除不可能的组合，即可把复杂度从 $O(n^2)$ 降到 $O(n)$。\n\n## 2. 高频模板：三数之和（排序 + 相向双指针 + 防重复）\n```python\ndef three_sum(nums: list[int]) -> list[list[int]]:\n    nums.sort()\n    res: list[list[int]] = []\n    n = len(nums)\n    for i in range(n - 2):\n        if nums[i] > 0:\n            break  # 最小值已大于 0，后面不可能凑出 0\n        if i > 0 and nums[i] == nums[i - 1]:\n            continue  # 跳过重复起点\n        l, r = i + 1, n - 1\n        while l < r:\n            s = nums[i] + nums[l] + nums[r]\n            if s == 0:\n                res.append([nums[i], nums[l], nums[r]])\n                while l < r and nums[l] == nums[l + 1]:\n                    l += 1\n                while l < r and nums[r] == nums[r - 1]:\n                    r -= 1\n                l += 1\n                r -= 1\n            elif s < 0:\n                l += 1\n            else:\n                r -= 1\n    return res\n```",
+    "knowledgePoints": [
+      "alg-kp-0032",
+      "alg-kp-0033",
+      "alg-kp-0031"
+    ],
+    "estimatedMinutes": 35
   },
   {
     "id": "mod-algorithm-interview-l-2",
     "courseId": "mod-algorithm-interview-c-1",
     "order": 2,
-    "title": "数据结构与算法刷题 配置文件覆盖与属性解析",
+    "title": "可变长滑动窗口与前缀和 + 哈希表",
     "slug": "lesson-1-2",
-    "summary": "学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
-    "contentMarkdown": "# 数据结构与算法刷题 配置文件覆盖与属性解析\n          \n## 1. 概述与背景\n在进行 `数据结构与算法刷题` 的开发实践中，`数据结构与算法刷题 配置文件覆盖与属性解析` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 数据结构与算法刷题 生产实践示例\nconsole.log(\"Initializing 数据结构与算法刷题 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "分清何时用滑动窗口（非负单调）何时用前缀和+哈希表（含负数求子数组和），背熟零死循环滑窗框架。",
+    "contentMarkdown": "# 可变长滑动窗口与前缀和 + 哈希表\n\n## 1. 滑动窗口 vs 前缀和哈希表选型\n- **数组全为正数/字符计数（满足窗口扩张单调性）**：用**滑动窗口**，右指针主动扩窗，不满足条件时左指针收缩，每个元素最多进出窗口各一次，严格 $O(n)$。\n- **数组包含负数（求“和为 K 的子数组个数”）**：滑窗单调性失效！必须改用 **前缀和 + 哈希表** 统计 `prefix - k` 出现次数。\n\n## 2. 通用滑动窗口模板（无重复字符的最长子串）\n```python\ndef length_of_longest_substring(s: str) -> int:\n    cnt: dict[str, int] = {}\n    left = ans = 0\n    for right, ch in enumerate(s):\n        cnt[ch] = cnt.get(ch, 0) + 1\n        while cnt[ch] > 1:  # 不满足合法条件，持续收缩左边界\n            cnt[s[left]] -= 1\n            left += 1\n        ans = max(ans, right - left + 1)\n    return ans\n```\n\n> [!TIP]\n> 写前缀和哈希表统计“和为 K 的子数组”时，哈希表初始化一定要放 **`{0: 1}`**，代表空前缀和出现 1 次，否则会漏掉从下标 0 开始的合法子数组！",
+    "knowledgePoints": [
+      "alg-kp-0034",
+      "alg-kp-0038",
+      "alg-kp-0049"
+    ],
+    "estimatedMinutes": 40
   },
   {
     "id": "mod-algorithm-interview-l-3",
     "courseId": "mod-algorithm-interview-c-2",
     "order": 1,
-    "title": "数据结构与算法刷题 API 接口规范与数据通信",
+    "title": "链表反转、环检测与 O(1) LRU 缓存设计",
     "slug": "lesson-2-1",
-    "summary": "掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
-    "contentMarkdown": "# 数据结构与算法刷题 API 接口规范与数据通信\n          \n## 1. 概述与背景\n在进行 `数据结构与算法刷题` 的开发实践中，`数据结构与算法刷题 API 接口规范与数据通信` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 数据结构与算法刷题 生产实践示例\nconsole.log(\"Initializing 数据结构与算法刷题 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "用虚拟头节点（Dummy Node）消除头指针特判，手写面试最高频手撕题：哈希表 + 双向链表 LRU Cache。",
+    "contentMarkdown": "# 链表反转、环检测与 O(1) LRU 缓存设计\n\n## 1. 链表题三大通用护身符\n- **哨兵节点 `dummy = ListNode(0, head)`**：只要头节点可能被删除或交换，无脑建哨兵节点，代码立刻省去一半边界 `if`。\n- **快慢指针（Floyd 判圈）**：`fast` 每次走 2 步、`slow` 走 1 步；相遇即有环，再让一个指针回到 `head` 同速前进，再次相遇点即为**环入口**。\n\n## 2. 面试第一高频设计题：O(1) LRU 缓存\n为什么必须用**哈希表 + 双向链表**？\n- 哈希表实现 `key -> node` 的 $O(1)$ 查找；\n- **双向**链表才能在拿到节点指针后，以 $O(1)$ 时间将任意节点从中间摘除并移动到表头（单链表删除节点找不到前驱）。\n\n```python\nfrom collections import OrderedDict\n\nclass LRUCache:\n    def __init__(self, capacity: int) -> None:\n        self.cap = capacity\n        self.cache: OrderedDict[int, int] = OrderedDict()\n\n    def get(self, key: int) -> int:\n        if key not in self.cache:\n            return -1\n        self.cache.move_to_end(key)  # 标记为最近使用\n        return self.cache[key]\n\n    def put(self, key: int, value: int) -> None:\n        if key in self.cache:\n            self.cache.move_to_end(key)\n        self.cache[key] = value\n        if len(self.cache) > self.cap:\n            self.cache.popitem(last=False)  # 淘汰最久未使用的队头\n```",
+    "knowledgePoints": [
+      "alg-kp-0055",
+      "alg-kp-0060",
+      "alg-kp-0048"
+    ],
+    "estimatedMinutes": 40
   },
   {
     "id": "mod-algorithm-interview-l-4",
     "courseId": "mod-algorithm-interview-c-2",
     "order": 2,
-    "title": "数据结构与算法刷题 核心控制器与数据校验机制",
+    "title": "单调栈与 Top-K 优先队列模板",
     "slug": "lesson-2-2",
-    "summary": "掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
-    "contentMarkdown": "# 数据结构与算法刷题 核心控制器与数据校验机制\n          \n## 1. 概述与背景\n在进行 `数据结构与算法刷题` 的开发实践中，`数据结构与算法刷题 核心控制器与数据校验机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 数据结构与算法刷题 生产实践示例\nconsole.log(\"Initializing 数据结构与算法刷题 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "识别“左边/右边第一个更大或更小元素”信号秒用单调栈，并用小顶堆在 O(n log k) 解决海量数据 Top-K。",
+    "contentMarkdown": "# 单调栈与 Top-K 优先队列模板\n\n## 1. 单调栈核心口诀\n凡是题目要求**“每个元素右侧/左侧第一个比它大（或小）的位置”**（每日温度、柱状图最大矩形、接雨水），栈内始终存**下标**并保持单调递减（找更大）或单调递增（找更小）：\n\n```python\ndef daily_temperatures(temps: list[int]) -> list[int]:\n    ans = [0] * len(temps)\n    stack: list[int] = []  # 栈底到栈顶温度单调递减\n    for i, t in enumerate(temps):\n        while stack and temps[stack[-1]] < t:\n            prev = stack.pop()\n            ans[prev] = i - prev\n        stack.append(i)\n    return ans\n```\n\n## 2. 海量数据 Top-K 为什么求“最大 K 个”反而用小顶堆？\n维护一个大小固定为 `K` 的**小顶堆**，堆顶是当前前 K 名里的“守门员（最小者）”。新元素只有大于堆顶时才替换堆顶并下沉，总时间 $O(n \\log k)$、空间仅 $O(k)$，非常适合流式大数据场景。",
+    "knowledgePoints": [
+      "alg-kp-0063",
+      "alg-kp-0064",
+      "alg-kp-0113",
+      "alg-kp-0116"
+    ],
+    "estimatedMinutes": 35
   },
   {
     "id": "mod-algorithm-interview-l-5",
     "courseId": "mod-algorithm-interview-c-3",
     "order": 1,
-    "title": "数据结构与算法刷题 缓存优化与垃圾回收调优",
+    "title": "二叉树递归双思维与最近公共祖先（LCA）",
     "slug": "lesson-3-1",
-    "summary": "定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
-    "contentMarkdown": "# 数据结构与算法刷题 缓存优化与垃圾回收调优\n          \n## 1. 概述与背景\n在进行 `数据结构与算法刷题` 的开发实践中，`数据结构与算法刷题 缓存优化与垃圾回收调优` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 数据结构与算法刷题 生产实践示例\nconsole.log(\"Initializing 数据结构与算法刷题 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "明确“自顶向下传参”与“自底向上汇总（后序）”两种递归范式，轻松写对直径、平衡判定与 LCA。",
+    "contentMarkdown": "# 二叉树递归双思维与最近公共祖先（LCA）\n\n## 1. 二叉树题的两种核心思维\n- **遍历思维（前序，自顶向下）**：把路径和、深度等状态作为参数向下传，到达叶子节点更新答案。\n- **分解问题思维（后序，自底向上）**：明确函数定义，直接信任左右子树的返回值，再在当前节点合并结果（树的高度、最大路径和、最近公共祖先全部属于此类）。\n\n## 2. 经典后序分解：最近公共祖先（LCA）\n```python\ndef lowest_common_ancestor(root, p, q):\n    if root is None or root is p or root is q:\n        return root\n    left = lowest_common_ancestor(root.left, p, q)\n    right = lowest_common_ancestor(root.right, p, q)\n    if left and right:\n        return root  # p 和 q 分别在左右子树，当前节点即 LCA\n    return left or right\n```",
+    "knowledgePoints": [
+      "alg-kp-0096",
+      "alg-kp-0101",
+      "alg-kp-0110"
+    ],
+    "estimatedMinutes": 40
   },
   {
     "id": "mod-algorithm-interview-l-6",
     "courseId": "mod-algorithm-interview-c-3",
     "order": 2,
-    "title": "数据结构与算法刷题 可观测性日志与分布式链路监控",
+    "title": "回溯剪枝框架与图搜索（拓扑排序 / Dijkstra）",
     "slug": "lesson-3-2",
-    "summary": "配置全局日志收集管道，分析高负载服务下的运行指标波动。",
-    "contentMarkdown": "# 数据结构与算法刷题 可观测性日志与分布式链路监控\n          \n## 1. 概述与背景\n在进行 `数据结构与算法刷题` 的开发实践中，`数据结构与算法刷题 可观测性日志与分布式链路监控` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// 数据结构与算法刷题 生产实践示例\nconsole.log(\"Initializing 数据结构与算法刷题 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "一套模板通吃排列/组合/子集及同层去重，掌握 Kahn 入度拓扑排序与堆优化 Dijkstra 最短路。",
+    "contentMarkdown": "# 回溯剪枝框架与图搜索（拓扑排序 / Dijkstra）\n\n## 1. 回溯三部曲与同层去重\n- **选择列表 → 做选择 → 递归 → 撤销选择**。\n- 若输入含重复元素（如组合总和 II），**先排序**，并在同一层循环中跳过相邻重复值：`if i > start and nums[i] == nums[i - 1]: continue`。\n\n## 2. 图算法两大必考模板\n- **课程表 / 依赖检测 → Kahn 拓扑排序（BFS + 入度数组）**：把入度为 0 的节点入队，不断弹出并把邻居入度 `-1`；最终出队总数 `< n` 即存在环。\n- **非负权图单源最短路 → 优先队列 Dijkstra**：每次从最小堆弹出距离最小的未确定节点松弛邻居，复杂度 $O((V + E) \\log V)$；遇到旧的过时距离条目直接 `if d > dist[u]: continue` 跳过。",
+    "knowledgePoints": [
+      "alg-kp-0075",
+      "alg-kp-0076",
+      "alg-kp-0136",
+      "alg-kp-0129"
+    ],
+    "estimatedMinutes": 45
+  },
+  {
+    "id": "mod-algorithm-interview-l-7",
+    "courseId": "mod-algorithm-interview-c-4",
+    "order": 1,
+    "title": "二分查找万能边界模板与“二分答案”思维",
+    "slug": "lesson-4-1",
+    "summary": "告别死循环与 `left <= right` 纠结，掌握统一左闭右开 `lower_bound` 模板与极值判定类“二分答案”。",
+    "contentMarkdown": "# 二分查找万能边界模板与“二分答案”思维\n\n## 1. 统一左闭右开 `lower_bound` 模板（永不死循环）\n记住这一套模板即可通吃“找第一个 `>= target`”、“找最后一个 `<= target`”以及所有二分答案题：\n\n```python\ndef lower_bound(nums: list[int], target: int) -> int:\n    left, right = 0, len(nums)  # 搜索区间 [left, right)\n    while left < right:\n        mid = left + (right - left) // 2\n        if nums[mid] >= target:\n            right = mid         # mid 可能是答案，保留在右边界\n        else:\n            left = mid + 1      # mid 一定太小，彻底排除\n    return left\n```\n\n## 2. 识别“二分答案”的黄金信号\n只要题目问**“最小化最大值”**或**“最大化最小值”**（如在 D 天内运完货物的最低运载能力、珂珂吃香蕉的最小速度），且写一个 $O(n)$ 的 `check(mid)` 函数就能判断 `mid` 是否可行、可行性具备单调性，直接对答案的值域做二分！",
+    "knowledgePoints": [
+      "alg-kp-0090",
+      "alg-kp-0091",
+      "alg-kp-0093"
+    ],
+    "estimatedMinutes": 40,
+    "practiceQuestionIds": [
+      "mod-algorithm-interview-q-25"
+    ]
+  },
+  {
+    "id": "mod-algorithm-interview-l-8",
+    "courseId": "mod-algorithm-interview-c-4",
+    "order": 2,
+    "title": "动态规划状态设计：背包、子序列与状态机 DP",
+    "slug": "lesson-4-2",
+    "summary": "用“定义状态 → 推导转移 → 明确遍历顺序与初始化”四步攻克 0-1 背包、完全背包与股票买卖状态机。",
+    "contentMarkdown": "# 动态规划状态设计：背包、子序列与状态机 DP\n\n## 1. 0-1 背包 vs 完全背包一维滚动数组铁律\n\n| 背包类型 | 每件物品可用次数 | 一维 `dp[j]` 内层容量遍历方向 | 原因 |\n| :--- | :--- | :--- | :--- |\n| **0-1 背包** | 最多 1 次 | **倒序**（`cap` → `w`） | 保证 `dp[j - w]` 来自上一行（未放过当前物品） |\n| **完全背包** | 无限次 | **正序**（`w` → `cap`） | 允许同一行内多次叠加当前物品 |\n\n```python\ndef coin_change(coins: list[int], amount: int) -> int:\n    \"\"\"完全背包：凑出 amount 的最少硬币数\"\"\"\n    dp = [amount + 1] * (amount + 1)\n    dp[0] = 0\n    for c in coins:\n        for j in range(c, amount + 1):  # 正序遍历\n            dp[j] = min(dp[j], dp[j - c] + 1)\n    return -1 if dp[amount] > amount else dp[amount]\n```\n\n## 2. 股票买卖系列统一思路：状态机 DP\n与其死背 6 道股票题，不如统一定义第 `i` 天的两种状态：`hold`（当前持股最大利润）与 `cash`（当前不持股最大利润），每天按“继续维持”或“买入/卖出”取 `max`，含冷冻期或手续费只需微调转移方程即可。",
+    "knowledgePoints": [
+      "alg-kp-0160",
+      "alg-kp-0161",
+      "alg-kp-0166"
+    ],
+    "estimatedMinutes": 45,
+    "practiceQuestionIds": [
+      "mod-algorithm-interview-q-26"
+    ]
   }
 ]

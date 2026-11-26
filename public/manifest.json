@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "数据结构与算法刷题",
+  "name": "OpenSkill Galaxy — 数据结构与算法刷题",
+  "description": "面向校招、实习、转码、编程考试、算法入门和技术面试的学习者，提供从数据结构基础到经典算法套路的静态课程、刷题、解析、模拟面试和案例训练模块。所有题目均为原创模拟练习。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-algorithm-interview/",
+  "scope": "/module-algorithm-interview/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

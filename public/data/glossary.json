@@ -13,7 +13,8 @@
       "算法",
       "Array"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0002",
@@ -29,7 +30,8 @@
       "算法",
       "String"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0003",
@@ -45,7 +47,8 @@
       "算法",
       "Stack"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0004",
@@ -61,7 +64,8 @@
       "算法",
       "Queue"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0005",
@@ -77,7 +81,8 @@
       "算法",
       "LinkedList"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0006",
@@ -93,7 +98,8 @@
       "算法",
       "Tree"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0007",
@@ -109,7 +115,8 @@
       "算法",
       "Graph"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0008",
@@ -125,7 +132,8 @@
       "算法",
       "HashTable"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0009",
@@ -141,7 +149,8 @@
       "算法",
       "Heap"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0010",
@@ -157,7 +166,8 @@
       "算法",
       "Trie"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0011",
@@ -173,7 +183,8 @@
       "算法",
       "BinaryTree"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0012",
@@ -189,7 +200,8 @@
       "算法",
       "BST"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0013",
@@ -205,7 +217,8 @@
       "算法",
       "AVL"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0014",
@@ -221,7 +234,8 @@
       "算法",
       "RedBlack"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0015",
@@ -237,7 +251,8 @@
       "算法",
       "BFS"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0016",
@@ -253,7 +268,8 @@
       "算法",
       "DFS"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0017",
@@ -269,7 +285,8 @@
       "算法",
       "DP"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0018",
@@ -285,7 +302,8 @@
       "算法",
       "Recursion"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0019",
@@ -301,7 +319,8 @@
       "算法",
       "Backtracking"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0020",
@@ -317,7 +336,8 @@
       "算法",
       "DivideConquer"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0021",
@@ -333,7 +353,8 @@
       "算法",
       "Greedy"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0022",
@@ -349,7 +370,8 @@
       "算法",
       "Sort"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0023",
@@ -365,7 +387,8 @@
       "算法",
       "QuickSort"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0024",
@@ -381,7 +404,8 @@
       "算法",
       "MergeSort"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0025",
@@ -397,7 +421,8 @@
       "算法",
       "BinarySearch"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0026",
@@ -413,7 +438,8 @@
       "算法",
       "TwoPointers"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0027",
@@ -429,7 +455,8 @@
       "算法",
       "SlidingWindow"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0028",
@@ -445,7 +472,8 @@
       "算法",
       "PrefixSum"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0029",
@@ -461,7 +489,8 @@
       "算法",
       "Topological"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0030",
@@ -477,7 +506,8 @@
       "算法",
       "UnionFind"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0031",
@@ -493,7 +523,8 @@
       "算法",
       "MST"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0032",
@@ -509,7 +540,8 @@
       "算法",
       "ShortestPath"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0033",
@@ -525,7 +557,8 @@
       "算法",
       "LIS"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0034",
@@ -541,7 +574,8 @@
       "算法",
       "LCS"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0035",
@@ -557,7 +591,8 @@
       "算法",
       "Knapsack"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0036",
@@ -573,7 +608,8 @@
       "算法",
       "BitManipulation"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0037",
@@ -589,7 +625,8 @@
       "算法",
       "KMP"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0038",
@@ -605,7 +642,8 @@
       "算法",
       "MonotonicStack"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0039",
@@ -621,7 +659,8 @@
       "算法",
       "PriorityQueue"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0040",
@@ -637,7 +676,8 @@
       "算法",
       "SegmentTree"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0041",
@@ -653,7 +693,8 @@
       "算法",
       "FenwickTree"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0042",
@@ -669,7 +710,8 @@
       "算法",
       "SweepLine"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0043",
@@ -685,7 +727,8 @@
       "算法",
       "MeetInMiddle"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0044",
@@ -701,7 +744,8 @@
       "算法",
       "Randomized"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0045",
@@ -717,7 +761,8 @@
       "算法",
       "RollingHash"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0046",
@@ -733,7 +778,8 @@
       "算法",
       "RabinKarp"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0047",
@@ -749,7 +795,8 @@
       "算法",
       "MonoQueue"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0048",
@@ -765,13 +812,14 @@
       "算法",
       "Deque"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0049",
     "term": "TopK",
     "category": "基础数据结构与算法",
-    "definition": "TopK是算法与数据结构中的重要概念。",
+    "definition": "保留最大的 k 个值可以维护容量为 k 的小根堆。新值超过堆顶时替换它；扫描结束时堆顶是第 k 大值，堆内其他元素无需完全排序。",
     "meaning": "TopK的含义与用法。",
     "explanation": "TopK在算法面试中经常出现，掌握TopK有助于高效解题。",
     "examples": [
@@ -797,7 +845,8 @@
       "算法",
       "KthLargest"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0051",
@@ -813,7 +862,8 @@
       "算法",
       "KthSmallest"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0052",
@@ -829,7 +879,8 @@
       "算法",
       "Median"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0053",
@@ -845,7 +896,8 @@
       "算法",
       "CycleDetection"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0054",
@@ -861,7 +913,8 @@
       "算法",
       "Floyd"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0055",
@@ -877,7 +930,8 @@
       "算法",
       "Dijkstra"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0056",
@@ -893,7 +947,8 @@
       "算法",
       "BellmanFord"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0057",
@@ -909,7 +964,8 @@
       "算法",
       "FloydWarshall"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0058",
@@ -925,7 +981,8 @@
       "算法",
       "Prim"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0059",
@@ -941,13 +998,14 @@
       "算法",
       "Kruskal"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0060",
     "term": "LCA",
     "category": "算法专题与进阶",
-    "definition": "LCA是算法与数据结构中的重要概念。",
+    "definition": "两个节点的最近公共祖先是它们共有祖先中深度最大的一个。若其中一个节点本身是另一个的祖先，答案可以是该节点自身。",
     "meaning": "LCA的含义与用法。",
     "explanation": "LCA在算法面试中经常出现，掌握LCA有助于高效解题。",
     "examples": [
@@ -973,7 +1031,8 @@
       "算法",
       "Serialize"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0062",
@@ -989,7 +1048,8 @@
       "算法",
       "Iterator"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0063",
@@ -1005,7 +1065,8 @@
       "算法",
       "LRU"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0064",
@@ -1021,7 +1082,8 @@
       "算法",
       "LFU"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0065",
@@ -1037,7 +1099,8 @@
       "算法",
       "BloomFilter"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0066",
@@ -1053,7 +1116,8 @@
       "算法",
       "SkipList"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0067",
@@ -1069,7 +1133,8 @@
       "算法",
       "BTree"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0068",
@@ -1085,7 +1150,8 @@
       "算法",
       "BPlusTree"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0069",
@@ -1101,7 +1167,8 @@
       "算法",
       "Streaming"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0070",
@@ -1117,7 +1184,8 @@
       "算法",
       "Reservoir"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0071",
@@ -1133,7 +1201,8 @@
       "算法",
       "CountMin"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0072",
@@ -1149,7 +1218,8 @@
       "算法",
       "HyperLogLog"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0073",
@@ -1165,7 +1235,8 @@
       "算法",
       "ConsistentHashing"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0074",
@@ -1181,7 +1252,8 @@
       "算法",
       "BigO"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0075",
@@ -1197,7 +1269,8 @@
       "算法",
       "Amortized"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0076",
@@ -1213,7 +1286,8 @@
       "算法",
       "Pigeonhole"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0077",
@@ -1229,7 +1303,8 @@
       "算法",
       "Catalan"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0078",
@@ -1245,7 +1320,8 @@
       "算法",
       "Stirling"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0079",
@@ -1261,7 +1337,8 @@
       "算法",
       "Euclidean"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0080",
@@ -1277,7 +1354,8 @@
       "算法",
       "Sieve"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0081",
@@ -1293,7 +1371,8 @@
       "算法",
       "Modular"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0082",
@@ -1309,7 +1388,8 @@
       "算法",
       "FastPower"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0083",
@@ -1325,7 +1405,8 @@
       "算法",
       "MatrixMult"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0084",
@@ -1341,7 +1422,8 @@
       "算法",
       "ConvexHull"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0085",
@@ -1357,7 +1439,8 @@
       "算法",
       "Manacher"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0086",
@@ -1373,7 +1456,8 @@
       "算法",
       "ZAlgorithm"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0087",
@@ -1389,7 +1473,8 @@
       "算法",
       "SuffixArray"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0088",
@@ -1405,7 +1490,8 @@
       "算法",
       "SuffixTree"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0089",
@@ -1421,7 +1507,8 @@
       "算法",
       "AhoCorasick"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0090",
@@ -1437,7 +1524,8 @@
       "算法",
       "ACAutomaton"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0091",
@@ -1453,7 +1541,8 @@
       "算法",
       "SparseTable"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0092",
@@ -1469,7 +1558,8 @@
       "算法",
       "RMQ"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0093",
@@ -1485,7 +1575,8 @@
       "算法",
       "MoAlgorithm"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0094",
@@ -1501,7 +1592,8 @@
       "算法",
       "CDQ"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0095",
@@ -1517,7 +1609,8 @@
       "算法",
       "FFT"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0096",
@@ -1533,7 +1626,8 @@
       "算法",
       "NTT"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0097",
@@ -1549,7 +1643,8 @@
       "算法",
       "Gaussian"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0098",
@@ -1565,7 +1660,8 @@
       "算法",
       "Simplex"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0099",
@@ -1581,7 +1677,8 @@
       "算法",
       "Hungarian"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0100",
@@ -1597,7 +1694,8 @@
       "算法",
       "KM"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0101",
@@ -1613,7 +1711,8 @@
       "算法",
       "Tarjan"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0102",
@@ -1629,7 +1728,8 @@
       "算法",
       "Kosaraju"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0103",
@@ -1645,7 +1745,8 @@
       "算法",
       "2SAT"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0104",
@@ -1661,7 +1762,8 @@
       "算法",
       "DancingLinks"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0105",
@@ -1677,7 +1779,8 @@
       "算法",
       "XOR"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0106",
@@ -1693,7 +1796,8 @@
       "算法",
       "GrayCode"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0107",
@@ -1709,7 +1813,8 @@
       "算法",
       "HammingWeight"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0108",
@@ -1725,7 +1830,8 @@
       "算法",
       "Lowbit"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0109",
@@ -1741,7 +1847,8 @@
       "算法",
       "StateCompression"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0110",
@@ -1757,7 +1864,8 @@
       "算法",
       "DigitDP"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0111",
@@ -1773,7 +1881,8 @@
       "算法",
       "ProbabilityDP"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0112",
@@ -1789,7 +1898,8 @@
       "算法",
       "ExpectationDP"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0113",
@@ -1805,7 +1915,8 @@
       "算法",
       "TreeDP"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0114",
@@ -1821,7 +1932,8 @@
       "算法",
       "DAGDP"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0115",
@@ -1837,7 +1949,8 @@
       "算法",
       "IntervalDP"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0116",
@@ -1853,7 +1966,8 @@
       "算法",
       "SquareRootDecomposition"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0117",
@@ -1869,7 +1983,8 @@
       "算法",
       "Blocking"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0118",
@@ -1885,7 +2000,8 @@
       "算法",
       "Bitset"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0119",
@@ -1901,7 +2017,8 @@
       "算法",
       "Memset"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0120",
@@ -1917,7 +2034,8 @@
       "算法",
       "Memorization"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0121",
@@ -1933,7 +2051,8 @@
       "算法",
       "TailRecursion"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0122",
@@ -1949,7 +2068,8 @@
       "算法",
       "Inline"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0123",
@@ -1965,7 +2085,8 @@
       "算法",
       "Lambda"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0124",
@@ -1981,7 +2102,8 @@
       "算法",
       "IteratorPattern"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0125",
@@ -1997,7 +2119,8 @@
       "算法",
       "FactoryPattern"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0126",
@@ -2013,7 +2136,8 @@
       "算法",
       "SingletonPattern"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0127",
@@ -2029,7 +2153,8 @@
       "算法",
       "ObserverPattern"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0128",
@@ -2045,7 +2170,8 @@
       "算法",
       "StrategyPattern"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0129",
@@ -2061,7 +2187,8 @@
       "算法",
       "TemplatePattern"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0130",
@@ -2077,7 +2204,8 @@
       "算法",
       "AdapterPattern"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0131",
@@ -2093,7 +2221,8 @@
       "算法",
       "ProxyPattern"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0132",
@@ -2109,7 +2238,8 @@
       "算法",
       "DecoratorPattern"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0133",
@@ -2125,7 +2255,8 @@
       "算法",
       "CommandPattern"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0134",
@@ -2141,7 +2272,8 @@
       "算法",
       "SortAlgorithm"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0135",
@@ -2157,7 +2289,8 @@
       "算法",
       "SearchAlgorithm"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0136",
@@ -2173,7 +2306,8 @@
       "算法",
       "GraphAlgorithm"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0137",
@@ -2189,7 +2323,8 @@
       "算法",
       "StringAlgorithm"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0138",
@@ -2205,7 +2340,8 @@
       "算法",
       "MathAlgorithm"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0139",
@@ -2221,7 +2357,8 @@
       "算法",
       "GeometryAlgorithm"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0140",
@@ -2237,7 +2374,8 @@
       "算法",
       "Simulation"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0141",
@@ -2253,7 +2391,8 @@
       "算法",
       "BruteForce"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0142",
@@ -2269,7 +2408,8 @@
       "算法",
       "Optimization"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0143",
@@ -2285,7 +2425,8 @@
       "算法",
       "Pruning"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0144",
@@ -2301,7 +2442,8 @@
       "算法",
       "Heuristic"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0145",
@@ -2317,7 +2459,8 @@
       "算法",
       "GreedyProof"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0146",
@@ -2333,7 +2476,8 @@
       "算法",
       "Induction"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0147",
@@ -2349,7 +2493,8 @@
       "算法",
       "Reduction"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0148",
@@ -2365,7 +2510,8 @@
       "算法",
       "Construction"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0149",
@@ -2381,7 +2527,8 @@
       "算法",
       "Counting"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0150",
@@ -2397,7 +2544,8 @@
       "算法",
       "Probability"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0151",
@@ -2413,7 +2561,8 @@
       "算法",
       "Combinatorics"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0152",
@@ -2429,7 +2578,8 @@
       "算法",
       "Permutation"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0153",
@@ -2445,7 +2595,8 @@
       "算法",
       "Combination"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0154",
@@ -2461,7 +2612,8 @@
       "算法",
       "Subset"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0155",
@@ -2477,7 +2629,8 @@
       "算法",
       "Partition"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0156",
@@ -2493,7 +2646,8 @@
       "算法",
       "Scheduling"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0157",
@@ -2509,7 +2663,8 @@
       "算法",
       "Routing"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0158",
@@ -2525,7 +2680,8 @@
       "算法",
       "Matching"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0159",
@@ -2541,7 +2697,8 @@
       "算法",
       "Assignment"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0160",
@@ -2557,7 +2714,8 @@
       "算法",
       "Packing"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0161",
@@ -2573,7 +2731,8 @@
       "算法",
       "Covering"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0162",
@@ -2589,7 +2748,8 @@
       "算法",
       "Coloring"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0163",
@@ -2605,7 +2765,8 @@
       "算法",
       "Flow"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0164",
@@ -2621,7 +2782,8 @@
       "算法",
       "Cut"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0165",
@@ -2637,7 +2799,8 @@
       "算法",
       "Match"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0166",
@@ -2653,7 +2816,8 @@
       "算法",
       "Set"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0167",
@@ -2669,7 +2833,8 @@
       "算法",
       "Map"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0168",
@@ -2685,7 +2850,8 @@
       "算法",
       "Vector"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0169",
@@ -2701,7 +2867,8 @@
       "算法",
       "Matrix"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0170",
@@ -2717,7 +2884,8 @@
       "算法",
       "Tensor"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0171",
@@ -2733,7 +2901,8 @@
       "算法",
       "Scalar"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0172",
@@ -2749,7 +2918,8 @@
       "算法",
       "Polynomial"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0173",
@@ -2765,7 +2935,8 @@
       "算法",
       "Equation"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0174",
@@ -2781,7 +2952,8 @@
       "算法",
       "Inequality"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0175",
@@ -2797,7 +2969,8 @@
       "算法",
       "Function"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0176",
@@ -2813,7 +2986,8 @@
       "算法",
       "Relation"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0177",
@@ -2829,7 +3003,8 @@
       "算法",
       "Group"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0178",
@@ -2845,7 +3020,8 @@
       "算法",
       "Ring"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0179",
@@ -2861,7 +3037,8 @@
       "算法",
       "Field"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0180",
@@ -2877,7 +3054,8 @@
       "算法",
       "Array"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0181",
@@ -2893,7 +3071,8 @@
       "算法",
       "String"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0182",
@@ -2909,7 +3088,8 @@
       "算法",
       "Stack"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0183",
@@ -2925,7 +3105,8 @@
       "算法",
       "Queue"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0184",
@@ -2941,7 +3122,8 @@
       "算法",
       "LinkedList"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0185",
@@ -2957,7 +3139,8 @@
       "算法",
       "Tree"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0186",
@@ -2973,7 +3156,8 @@
       "算法",
       "Graph"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0187",
@@ -2989,7 +3173,8 @@
       "算法",
       "HashTable"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0188",
@@ -3005,7 +3190,8 @@
       "算法",
       "Heap"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0189",
@@ -3021,7 +3207,8 @@
       "算法",
       "Trie"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0190",
@@ -3037,7 +3224,8 @@
       "算法",
       "BinaryTree"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0191",
@@ -3053,7 +3241,8 @@
       "算法",
       "BST"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0192",
@@ -3069,7 +3258,8 @@
       "算法",
       "AVL"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0193",
@@ -3085,7 +3275,8 @@
       "算法",
       "RedBlack"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0194",
@@ -3101,7 +3292,8 @@
       "算法",
       "BFS"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0195",
@@ -3117,7 +3309,8 @@
       "算法",
       "DFS"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0196",
@@ -3133,7 +3326,8 @@
       "算法",
       "DP"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0197",
@@ -3149,7 +3343,8 @@
       "算法",
       "Recursion"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0198",
@@ -3165,7 +3360,8 @@
       "算法",
       "Backtracking"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0199",
@@ -3181,7 +3377,8 @@
       "算法",
       "DivideConquer"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0200",
@@ -3197,7 +3394,8 @@
       "算法",
       "Greedy"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0201",
@@ -3213,7 +3411,8 @@
       "算法",
       "Sort"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0202",
@@ -3229,7 +3428,8 @@
       "算法",
       "QuickSort"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0203",
@@ -3245,7 +3445,8 @@
       "算法",
       "MergeSort"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0204",
@@ -3261,7 +3462,8 @@
       "算法",
       "BinarySearch"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0205",
@@ -3277,7 +3479,8 @@
       "算法",
       "TwoPointers"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0206",
@@ -3293,7 +3496,8 @@
       "算法",
       "SlidingWindow"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0207",
@@ -3309,7 +3513,8 @@
       "算法",
       "PrefixSum"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0208",
@@ -3325,7 +3530,8 @@
       "算法",
       "Topological"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0209",
@@ -3341,7 +3547,8 @@
       "算法",
       "UnionFind"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0210",
@@ -3357,7 +3564,8 @@
       "算法",
       "MST"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0211",
@@ -3373,7 +3581,8 @@
       "算法",
       "ShortestPath"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0212",
@@ -3389,7 +3598,8 @@
       "算法",
       "LIS"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0213",
@@ -3405,7 +3615,8 @@
       "算法",
       "LCS"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0214",
@@ -3421,7 +3632,8 @@
       "算法",
       "Knapsack"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0215",
@@ -3437,7 +3649,8 @@
       "算法",
       "BitManipulation"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0216",
@@ -3453,7 +3666,8 @@
       "算法",
       "KMP"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0217",
@@ -3469,7 +3683,8 @@
       "算法",
       "MonotonicStack"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0218",
@@ -3485,7 +3700,8 @@
       "算法",
       "PriorityQueue"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0219",
@@ -3501,7 +3717,8 @@
       "算法",
       "SegmentTree"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0220",
@@ -3517,7 +3734,8 @@
       "算法",
       "FenwickTree"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0221",
@@ -3533,7 +3751,8 @@
       "算法",
       "SweepLine"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0222",
@@ -3549,7 +3768,8 @@
       "算法",
       "MeetInMiddle"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0223",
@@ -3565,7 +3785,8 @@
       "算法",
       "Randomized"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0224",
@@ -3581,7 +3802,8 @@
       "算法",
       "RollingHash"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0225",
@@ -3597,7 +3819,8 @@
       "算法",
       "RabinKarp"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0226",
@@ -3613,7 +3836,8 @@
       "算法",
       "MonoQueue"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0227",
@@ -3629,13 +3853,14 @@
       "算法",
       "Deque"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0228",
     "term": "TopK",
     "category": "算法专题与进阶",
-    "definition": "TopK是算法与数据结构中的重要概念。",
+    "definition": "保留最大的 k 个值可以维护容量为 k 的小根堆。新值超过堆顶时替换它；扫描结束时堆顶是第 k 大值，堆内其他元素无需完全排序。",
     "meaning": "TopK的含义与用法。",
     "explanation": "TopK在算法面试中经常出现，掌握TopK有助于高效解题。",
     "examples": [
@@ -3661,7 +3886,8 @@
       "算法",
       "KthLargest"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0230",
@@ -3677,7 +3903,8 @@
       "算法",
       "KthSmallest"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0231",
@@ -3693,7 +3920,8 @@
       "算法",
       "Median"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0232",
@@ -3709,7 +3937,8 @@
       "算法",
       "CycleDetection"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0233",
@@ -3725,7 +3954,8 @@
       "算法",
       "Floyd"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0234",
@@ -3741,7 +3971,8 @@
       "算法",
       "Dijkstra"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0235",
@@ -3757,7 +3988,8 @@
       "算法",
       "BellmanFord"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0236",
@@ -3773,7 +4005,8 @@
       "算法",
       "FloydWarshall"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0237",
@@ -3789,7 +4022,8 @@
       "算法",
       "Prim"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0238",
@@ -3805,13 +4039,14 @@
       "算法",
       "Kruskal"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0239",
     "term": "LCA",
     "category": "基础数据结构与算法",
-    "definition": "LCA是算法与数据结构中的重要概念。",
+    "definition": "两个节点的最近公共祖先是它们共有祖先中深度最大的一个。若其中一个节点本身是另一个的祖先，答案可以是该节点自身。",
     "meaning": "LCA的含义与用法。",
     "explanation": "LCA在算法面试中经常出现，掌握LCA有助于高效解题。",
     "examples": [
@@ -3837,7 +4072,8 @@
       "算法",
       "Serialize"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0241",
@@ -3853,7 +4089,8 @@
       "算法",
       "Iterator"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0242",
@@ -3869,7 +4106,8 @@
       "算法",
       "LRU"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0243",
@@ -3885,7 +4123,8 @@
       "算法",
       "LFU"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0244",
@@ -3901,7 +4140,8 @@
       "算法",
       "BloomFilter"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0245",
@@ -3917,7 +4157,8 @@
       "算法",
       "SkipList"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0246",
@@ -3933,7 +4174,8 @@
       "算法",
       "BTree"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0247",
@@ -3949,7 +4191,8 @@
       "算法",
       "BPlusTree"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0248",
@@ -3965,7 +4208,8 @@
       "算法",
       "Streaming"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0249",
@@ -3981,7 +4225,8 @@
       "算法",
       "Reservoir"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0250",
@@ -3997,7 +4242,8 @@
       "算法",
       "CountMin"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0251",
@@ -4013,7 +4259,8 @@
       "算法",
       "HyperLogLog"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0252",
@@ -4029,7 +4276,8 @@
       "算法",
       "ConsistentHashing"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0253",
@@ -4045,7 +4293,8 @@
       "算法",
       "BigO"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0254",
@@ -4061,7 +4310,8 @@
       "算法",
       "Amortized"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0255",
@@ -4077,7 +4327,8 @@
       "算法",
       "Pigeonhole"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0256",
@@ -4093,7 +4344,8 @@
       "算法",
       "Catalan"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0257",
@@ -4109,7 +4361,8 @@
       "算法",
       "Stirling"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0258",
@@ -4125,7 +4378,8 @@
       "算法",
       "Euclidean"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0259",
@@ -4141,7 +4395,8 @@
       "算法",
       "Sieve"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0260",
@@ -4157,7 +4412,8 @@
       "算法",
       "Modular"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0261",
@@ -4173,7 +4429,8 @@
       "算法",
       "FastPower"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0262",
@@ -4189,7 +4446,8 @@
       "算法",
       "MatrixMult"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0263",
@@ -4205,7 +4463,8 @@
       "算法",
       "ConvexHull"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0264",
@@ -4221,7 +4480,8 @@
       "算法",
       "Manacher"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0265",
@@ -4237,7 +4497,8 @@
       "算法",
       "ZAlgorithm"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0266",
@@ -4253,7 +4514,8 @@
       "算法",
       "SuffixArray"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0267",
@@ -4269,7 +4531,8 @@
       "算法",
       "SuffixTree"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0268",
@@ -4285,7 +4548,8 @@
       "算法",
       "AhoCorasick"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0269",
@@ -4301,7 +4565,8 @@
       "算法",
       "ACAutomaton"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0270",
@@ -4317,7 +4582,8 @@
       "算法",
       "SparseTable"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0271",
@@ -4333,7 +4599,8 @@
       "算法",
       "RMQ"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0272",
@@ -4349,7 +4616,8 @@
       "算法",
       "MoAlgorithm"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0273",
@@ -4365,7 +4633,8 @@
       "算法",
       "CDQ"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0274",
@@ -4381,7 +4650,8 @@
       "算法",
       "FFT"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0275",
@@ -4397,7 +4667,8 @@
       "算法",
       "NTT"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0276",
@@ -4413,7 +4684,8 @@
       "算法",
       "Gaussian"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0277",
@@ -4429,7 +4701,8 @@
       "算法",
       "Simplex"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0278",
@@ -4445,7 +4718,8 @@
       "算法",
       "Hungarian"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0279",
@@ -4461,7 +4735,8 @@
       "算法",
       "KM"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0280",
@@ -4477,7 +4752,8 @@
       "算法",
       "Tarjan"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0281",
@@ -4493,7 +4769,8 @@
       "算法",
       "Kosaraju"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0282",
@@ -4509,7 +4786,8 @@
       "算法",
       "2SAT"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0283",
@@ -4525,7 +4803,8 @@
       "算法",
       "DancingLinks"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0284",
@@ -4541,7 +4820,8 @@
       "算法",
       "XOR"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0285",
@@ -4557,7 +4837,8 @@
       "算法",
       "GrayCode"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0286",
@@ -4573,7 +4854,8 @@
       "算法",
       "HammingWeight"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0287",
@@ -4589,7 +4871,8 @@
       "算法",
       "Lowbit"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0288",
@@ -4605,7 +4888,8 @@
       "算法",
       "StateCompression"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0289",
@@ -4621,7 +4905,8 @@
       "算法",
       "DigitDP"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0290",
@@ -4637,7 +4922,8 @@
       "算法",
       "ProbabilityDP"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0291",
@@ -4653,7 +4939,8 @@
       "算法",
       "ExpectationDP"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0292",
@@ -4669,7 +4956,8 @@
       "算法",
       "TreeDP"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0293",
@@ -4685,7 +4973,8 @@
       "算法",
       "DAGDP"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0294",
@@ -4701,7 +4990,8 @@
       "算法",
       "IntervalDP"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0295",
@@ -4717,7 +5007,8 @@
       "算法",
       "SquareRootDecomposition"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0296",
@@ -4733,7 +5024,8 @@
       "算法",
       "Blocking"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0297",
@@ -4749,7 +5041,8 @@
       "算法",
       "Bitset"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0298",
@@ -4765,7 +5058,8 @@
       "算法",
       "Memset"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0299",
@@ -4781,7 +5075,8 @@
       "算法",
       "Memorization"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0300",
@@ -4797,7 +5092,8 @@
       "算法",
       "TailRecursion"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0301",
@@ -4813,7 +5109,8 @@
       "算法",
       "Inline"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0302",
@@ -4829,7 +5126,8 @@
       "算法",
       "Lambda"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0303",
@@ -4845,7 +5143,8 @@
       "算法",
       "IteratorPattern"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0304",
@@ -4861,7 +5160,8 @@
       "算法",
       "FactoryPattern"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0305",
@@ -4877,7 +5177,8 @@
       "算法",
       "SingletonPattern"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0306",
@@ -4893,7 +5194,8 @@
       "算法",
       "ObserverPattern"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0307",
@@ -4909,7 +5211,8 @@
       "算法",
       "StrategyPattern"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0308",
@@ -4925,7 +5228,8 @@
       "算法",
       "TemplatePattern"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0309",
@@ -4941,7 +5245,8 @@
       "算法",
       "AdapterPattern"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0310",
@@ -4957,7 +5262,8 @@
       "算法",
       "ProxyPattern"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0311",
@@ -4973,7 +5279,8 @@
       "算法",
       "DecoratorPattern"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0312",
@@ -4989,7 +5296,8 @@
       "算法",
       "CommandPattern"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0313",
@@ -5005,7 +5313,8 @@
       "算法",
       "SortAlgorithm"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0314",
@@ -5021,7 +5330,8 @@
       "算法",
       "SearchAlgorithm"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0315",
@@ -5037,7 +5347,8 @@
       "算法",
       "GraphAlgorithm"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0316",
@@ -5053,7 +5364,8 @@
       "算法",
       "StringAlgorithm"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0317",
@@ -5069,7 +5381,8 @@
       "算法",
       "MathAlgorithm"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0318",
@@ -5085,7 +5398,8 @@
       "算法",
       "GeometryAlgorithm"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0319",
@@ -5101,7 +5415,8 @@
       "算法",
       "Simulation"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0320",
@@ -5117,7 +5432,8 @@
       "算法",
       "BruteForce"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0321",
@@ -5133,7 +5449,8 @@
       "算法",
       "Optimization"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0322",
@@ -5149,7 +5466,8 @@
       "算法",
       "Pruning"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0323",
@@ -5165,7 +5483,8 @@
       "算法",
       "Heuristic"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0324",
@@ -5181,7 +5500,8 @@
       "算法",
       "GreedyProof"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0325",
@@ -5197,7 +5517,8 @@
       "算法",
       "Induction"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0326",
@@ -5213,7 +5534,8 @@
       "算法",
       "Reduction"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0327",
@@ -5229,7 +5551,8 @@
       "算法",
       "Construction"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0328",
@@ -5245,7 +5568,8 @@
       "算法",
       "Counting"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0329",
@@ -5261,7 +5585,8 @@
       "算法",
       "Probability"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0330",
@@ -5277,7 +5602,8 @@
       "算法",
       "Combinatorics"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0331",
@@ -5293,7 +5619,8 @@
       "算法",
       "Permutation"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0332",
@@ -5309,7 +5636,8 @@
       "算法",
       "Combination"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0333",
@@ -5325,7 +5653,8 @@
       "算法",
       "Subset"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0334",
@@ -5341,7 +5670,8 @@
       "算法",
       "Partition"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0335",
@@ -5357,7 +5687,8 @@
       "算法",
       "Scheduling"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0336",
@@ -5373,7 +5704,8 @@
       "算法",
       "Routing"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0337",
@@ -5389,7 +5721,8 @@
       "算法",
       "Matching"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0338",
@@ -5405,7 +5738,8 @@
       "算法",
       "Assignment"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0339",
@@ -5421,7 +5755,8 @@
       "算法",
       "Packing"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0340",
@@ -5437,7 +5772,8 @@
       "算法",
       "Covering"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0341",
@@ -5453,7 +5789,8 @@
       "算法",
       "Coloring"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0342",
@@ -5469,7 +5806,8 @@
       "算法",
       "Flow"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0343",
@@ -5485,7 +5823,8 @@
       "算法",
       "Cut"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0344",
@@ -5501,7 +5840,8 @@
       "算法",
       "Match"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0345",
@@ -5517,7 +5857,8 @@
       "算法",
       "Set"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0346",
@@ -5533,7 +5874,8 @@
       "算法",
       "Map"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0347",
@@ -5549,7 +5891,8 @@
       "算法",
       "Vector"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0348",
@@ -5565,7 +5908,8 @@
       "算法",
       "Matrix"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0349",
@@ -5581,7 +5925,8 @@
       "算法",
       "Tensor"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0350",
@@ -5597,7 +5942,8 @@
       "算法",
       "Scalar"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0351",
@@ -5613,7 +5959,8 @@
       "算法",
       "Polynomial"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0352",
@@ -5629,7 +5976,8 @@
       "算法",
       "Equation"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0353",
@@ -5645,7 +5993,8 @@
       "算法",
       "Inequality"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0354",
@@ -5661,7 +6010,8 @@
       "算法",
       "Function"
     ],
-    "difficulty": "easy"
+    "difficulty": "easy",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0355",
@@ -5677,7 +6027,8 @@
       "算法",
       "Relation"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0356",
@@ -5693,7 +6044,8 @@
       "算法",
       "Group"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0357",
@@ -5709,7 +6061,8 @@
       "算法",
       "Ring"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0358",
@@ -5725,7 +6078,8 @@
       "算法",
       "Field"
     ],
-    "difficulty": "medium"
+    "difficulty": "medium",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0359",
@@ -5741,7 +6095,8 @@
       "算法",
       "Array"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   },
   {
     "id": "alg-gloss-0360",
@@ -5757,6 +6112,7 @@
       "算法",
       "String"
     ],
-    "difficulty": "hard"
+    "difficulty": "hard",
+    "editorialStatus": "draft"
   }
 ]
